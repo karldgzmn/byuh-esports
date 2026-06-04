@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BYU-Hawaii Esports Club</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo" onclick="goPage('home')">BYUH<em> Esports</em></div>
+    <div class="nav-links" id="navLinks">
+      <button class="active" onclick="goPage('home')">Home</button>
+      <button onclick="goPage('tournaments')">Tournaments</button>
+      <button onclick="goPage('register')">Register</button>
+      <button onclick="goPage('hof')">Hall of Fame</button>
+      <button onclick="goPage('calendar')">Calendar</button>
+      <button onclick="goPage('officers')">Officers</button>
+    </div>
+    <button class="nav-cta" onclick="goPage('register')">Register Now</button>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</button>
+  </div>
+</nav>
+
+<!-- ═══════ HOME ═══════ -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <div class="hero-grid"></div><div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-pill"><div class="pill-dot"></div>BYU-Hawaii Campus Organization &middot; Est. 2024</div>
+      <h1>Compete.<br><span class="line2">Connect. Win.</span></h1>
+      <p class="hero-sub">The official esports club at BYU-Hawaii. Open tournaments in Valorant, Dota 2, MLBB, Tekken 8, and more &mdash; every semester, for every skill level.</p>
+      <div class="hero-btns">
+        <button class="btn btn-primary" onclick="goPage('register')">Join a Tournament</button>
+        <a href="https://discord.gg/VZm8SS4W" target="_blank" class="btn btn-discord">&#128172; Discord</a>
+        <button class="btn btn-ghost" onclick="goPage('tournaments')">Browse Archive</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>3+</strong><span>Games Active</span></div>
+        <div class="hero-stat"><strong>2+</strong><span>Semesters</span></div>
+        <div class="hero-stat"><strong>100+</strong><span>Members</span></div>
+        <div class="hero-stat"><strong>Free</strong><span>To Join</span></div>
+      </div>
+    </div>
+    <div class="scroll-ind"><div class="scroll-arr"></div>Scroll</div>
+  </div>
+
+  <div class="game-strip">
+    <div class="gs-inner">
+      <div class="gs-label">Active Games</div>
+      <div class="game-chip"><div class="chip-dot" style="background:var(--red)"></div>Dota 2</div>
+      <div class="game-chip"><div class="chip-dot" style="background:var(--accent)"></div>Valorant</div>
+      <div class="game-chip"><div class="chip-dot" style="background:#e8ff00"></div>MLBB</div>
+      <div class="game-chip"><div class="chip-dot" style="background:#a78bfa"></div>Tekken 8</div>
+      <div class="game-chip"><div class="chip-dot" style="background:var(--green)"></div>More Coming</div>
+    </div>
+  </div>
+
+  <section style="background:var(--bg)">
+    <div class="s-inner">
+      <div class="cd-wrap">
+        <div class="cd-info">
+          <strong>Tekken 8 Tournament &mdash; June 7, 2026</strong>
+          <span>Registration link opening soon &middot; Watch Discord for announcement</span>
+        </div>
+        <div class="cd-digits">
+          <div class="cd-unit"><span class="cd-num" id="cd-d">--</span><span class="cd-lbl">Days</span></div>
+          <div class="cd-unit"><span class="cd-num" id="cd-h">--</span><span class="cd-lbl">Hrs</span></div>
+          <div class="cd-unit"><span class="cd-num" id="cd-m">--</span><span class="cd-lbl">Min</span></div>
+          <div class="cd-unit"><span class="cd-num" id="cd-s">--</span><span class="cd-lbl">Sec</span></div>
+        </div>
+        <button class="btn btn-primary" onclick="goPage('register')">View Details</button>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <div class="s-label">Latest</div>
+          <h2 class="s-title" style="font-size:1.85rem;margin-bottom:1.1rem">Announcements</h2>
+          <div class="ann-list">
+            <div class="ann-item"><div class="ann-dot" style="background:var(--accent)"></div><div><div class="ann-title">Tekken 8 Tournament &mdash; June 7, 2026</div><div class="ann-meta">Registration link coming soon &middot; Solo bracket format</div></div></div>
+            <div class="ann-item"><div class="ann-dot" style="background:#e8ff00"></div><div><div class="ann-title">MLBB Tournament &mdash; Now Active</div><div class="ann-meta"><a href="https://mlbb-tournament-yrsv.vercel.app/" target="_blank" style="color:var(--accent)">View live bracket &#8594;</a></div></div></div>
+            <div class="ann-item"><div class="ann-dot" style="background:var(--accent)"></div><div><div class="ann-title">Winter 2026 Champions Crowned</div><div class="ann-meta">Buko No Hero! (Valorant) &middot; Nephi and Friends (Dota 2)</div></div></div>
+            <div class="ann-item"><div class="ann-dot" style="background:var(--green)"></div><div><div class="ann-title">Club membership is free for all BYUH students</div><div class="ann-meta">Join Discord &middot; Follow on Facebook &amp; Instagram</div></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="s-label">Connect</div>
+          <h2 class="s-title" style="font-size:1.85rem;margin-bottom:1.1rem">Find Us Online</h2>
+          <div class="soc-col">
+            <a href="https://discord.gg/VZm8SS4W" target="_blank" class="soc-btn discord">&#128172; Join our Discord Server</a>
+            <a href="https://www.facebook.com/profile.php?id=61588500119719" target="_blank" class="soc-btn">&#128216; Facebook Page</a>
+            <a href="https://www.instagram.com/byuhesportlobby/" target="_blank" class="soc-btn">&#128247; @byuhesportlobby on Instagram</a>
+            <a href="https://mlbb-tournament-yrsv.vercel.app/" target="_blank" class="soc-btn mlbb">&#127918; MLBB Tournament Bracket</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--bg2);border-top:1px solid var(--border)">
+    <div class="s-inner">
+      <div class="s-label">Winter 2026</div>
+      <h2 class="s-title" style="margin-bottom:.5rem">Recent Champions</h2>
+      <p class="s-sub" style="margin-bottom:2rem">The teams that won it all this semester.</p>
+      <div class="hof-grid" id="home-champs"></div>
+      <div style="margin-top:1.6rem;text-align:center">
+        <button class="btn btn-ghost" onclick="goPage('hof')">Full Hall of Fame &#8594;</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════ TOURNAMENTS ═══════ -->
+<div id="page-tournaments" class="page">
+  <section>
+    <div class="s-inner">
+      <div class="s-label">Archive</div>
+      <h2 class="s-title">Tournament History</h2>
+      <p class="s-sub" style="margin-bottom:2rem">Click any active card to visit its bracket page.</p>
+      <div class="stats-row">
+        <div class="stat-box"><div class="stat-num">4+</div><div class="stat-lbl">Tournaments</div></div>
+        <div class="stat-box"><div class="stat-num">3</div><div class="stat-lbl">Active Games</div></div>
+        <div class="stat-box"><div class="stat-num">100+</div><div class="stat-lbl">Players</div></div>
+        <div class="stat-box"><div class="stat-num">2</div><div class="stat-lbl">Semesters</div></div>
+      </div>
+      <div class="filter-row">
+        <input class="f-input" type="text" placeholder="Search tournaments..." id="ts-q" oninput="filterT()">
+        <select class="f-select" id="ts-game" onchange="filterT()">
+          <option value="">All Games</option>
+          <option>Valorant</option><option>Dota 2</option><option>MLBB</option><option>Tekken 8</option>
+        </select>
+        <select class="f-select" id="ts-sem" onchange="filterT()">
+          <option value="">All Semesters</option>
+          <option>Winter 2026</option><option>Spring 2026</option>
+        </select>
+      </div>
+      <div class="grid-3" id="t-grid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════ REGISTER ═══════ -->
+<div id="page-register" class="page">
+  <section>
+    <div class="s-inner">
+      <div class="s-label">Registration Portal</div>
+      <h2 class="s-title">Sign Up for Tournaments</h2>
+      <p class="s-sub" style="margin-bottom:2rem">Open to all BYU-Hawaii students. Free to enter.</p>
+      <div class="reg-grid">
+        <div class="reg-card">
+          <div class="reg-status"><div class="s-dot d-soon"></div><span style="color:var(--orange)">Registration Opening Soon</span></div>
+          <h3>Tekken 8 Tournament</h3>
+          <p>Solo bracket. June 7, 2026. The registration link will be posted here and on Discord when it opens.</p>
+          <div class="reg-detail">&#128197; <strong>Date:</strong> June 7, 2026</div>
+          <div class="reg-detail">&#128100; <strong>Format:</strong> Solo (1v1)</div>
+          <div class="reg-detail">&#9203; <strong>Status:</strong> Not yet open</div>
+          <button class="reg-btn reg-btn-off">Registration Opens Soon</button>
+        </div>
+        <div class="reg-card">
+          <div class="reg-status"><div class="s-dot d-open"></div><span style="color:var(--green)">Active Tournament</span></div>
+          <h3>MLBB Tournament</h3>
+          <p>Ongoing tournament. View the live bracket, standings, and match results on the dedicated tournament page.</p>
+          <div class="reg-detail">&#127918; <strong>Game:</strong> Mobile Legends: Bang Bang</div>
+          <div class="reg-detail">&#128279; <strong>Site:</strong> mlbb-tournament-yrsv.vercel.app</div>
+          <a href="https://mlbb-tournament-yrsv.vercel.app/" target="_blank" class="reg-btn">View Tournament &#8594;</a>
+        </div>
+        <div class="reg-card">
+          <div class="reg-status"><div class="s-dot d-open"></div><span style="color:var(--green)">Always Open</span></div>
+          <h3>Join the Club</h3>
+          <p>Free for all BYUH students. Join Discord for tournament announcements, LFG channels, and match updates.</p>
+          <div class="reg-detail">&#128172; <strong>Discord:</strong> discord.gg/VZm8SS4W</div>
+          <div class="reg-detail">&#128216; <strong>Facebook:</strong> BYUH Esports Club</div>
+          <div class="reg-detail">&#128247; <strong>Instagram:</strong> @byuhesportlobby</div>
+          <a href="https://discord.gg/VZm8SS4W" target="_blank" class="reg-btn">Join Discord &#8594;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════ HALL OF FAME ═══════ -->
+<div id="page-hof" class="page">
+  <section>
+    <div class="s-inner">
+      <div class="s-label">Champions</div>
+      <h2 class="s-title">Hall of Fame</h2>
+      <p class="s-sub" style="margin-bottom:2rem">Every semester's champions across all games.</p>
+      <div class="sem-tabs">
+        <button class="sem-tab active" onclick="setHofTab(this,'w26')">Winter 2026</button>
+      </div>
+      <div class="hof-grid" id="hof-grid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════ CALENDAR ═══════ -->
+<div id="page-calendar" class="page">
+  <section>
+    <div class="s-inner">
+      <div class="s-label">Schedule</div>
+      <h2 class="s-title">Event Calendar</h2>
+      <p class="s-sub" style="margin-bottom:2rem">Upcoming tournaments, meetings, and events.</p>
+      <div class="cal-list">
+        <div class="cal-item">
+          <div class="cal-date-box"><div class="cal-date-num">7</div><div class="cal-date-mon">Jun</div></div>
+          <div class="cal-info"><h4>Tekken 8 Tournament</h4><p>Solo bracket &middot; Registration link coming soon &middot; Watch Discord for updates</p></div>
+          <div class="cal-badge">Tekken 8</div>
+        </div>
+        <div class="cal-item">
+          <div class="cal-date-box"><div class="cal-date-num" style="font-size:1.05rem;line-height:1.4">Live</div><div class="cal-date-mon">Now</div></div>
+          <div class="cal-info"><h4>MLBB Tournament &mdash; Active</h4><p><a href="https://mlbb-tournament-yrsv.vercel.app/" target="_blank" style="color:var(--accent)">View live bracket &#8594;</a></p></div>
+          <div class="cal-badge" style="border-color:var(--green);color:var(--green)">MLBB</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════ OFFICERS ═══════ -->
+<div id="page-officers" class="page">
+  <section>
+    <div class="s-inner">
+      <div class="s-label">Leadership</div>
+      <h2 class="s-title">Officer Directory</h2>
+      <p class="s-sub" style="margin-bottom:2rem">The students running BYU-Hawaii Esports Club.</p>
+      <div class="off-grid">
+        <div class="off-card"><div class="off-av">KG</div><div class="off-name">Karl De Guzman</div><div class="off-role">President</div></div>
+        <div class="off-card"><div class="off-av">KD</div><div class="off-name">Kim Dumale</div><div class="off-role">VP Activities</div></div>
+        <div class="off-card"><div class="off-av">BK</div><div class="off-name">Bima Kristiawan</div><div class="off-role">VP Careers &amp; Services</div></div>
+        <div class="off-card"><div class="off-av">BB</div><div class="off-name">Blaise Billones</div><div class="off-role">Secretary</div></div>
+        <div class="off-card"><div class="off-av">DB</div><div class="off-name">Dio Bondon</div><div class="off-role">Treasurer</div></div>
+      </div>
+      <hr class="div">
+      <p style="font-size:.84rem;color:var(--muted)">
+        Contact us on <a href="https://discord.gg/VZm8SS4W" target="_blank" style="color:var(--accent)">Discord</a> &middot;
+        <a href="https://www.instagram.com/byuhesportlobby/" target="_blank" style="color:var(--accent)">Instagram</a> &middot;
+        <a href="https://www.facebook.com/profile.php?id=61588500119719" target="_blank" style="color:var(--accent)">Facebook</a>
+      </p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>&copy; 2026 <strong>BYU-Hawaii Esports Club</strong> &middot; All rights reserved</p>
+  <p style="margin-top:.4rem">
+    <a href="https://discord.gg/VZm8SS4W" target="_blank">Discord</a> &middot;
+    <a href="https://www.facebook.com/profile.php?id=61588500119719" target="_blank">Facebook</a> &middot;
+    <a href="https://www.instagram.com/byuhesportlobby/" target="_blank">Instagram</a> &middot;
+    <a href="https://mlbb-tournament-yrsv.vercel.app/" target="_blank">MLBB Tournament</a>
+  </p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
